@@ -23,7 +23,7 @@
     "node-fetch": "^2.7.0",
     "ollama": "^0.5.9",
     "sqlite3": "^5.1.7",
-    "ws": "^8.14.2"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "concurrently": "^8.2.2",
